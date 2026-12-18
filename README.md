@@ -2,7 +2,7 @@
 
 An interactive site that turns a Medicare data file into plain-language answers about hospital readmissions, for 3,055 US hospitals and six conditions.
 
-**[Open the live site](https://YOUR-USERNAME.github.io/hospital-readmissions-explorer/)**
+**[Open the live site](https://proftohire-arch.github.io/hospital-readmissions-explorer/)**
 
 ![National story page](preview.png)
 
@@ -36,15 +36,13 @@ Medicare publishes how each hospital's readmissions compare with what was expect
 
 ## How it was checked
 
-The page has a built-in self-test that compares its calculations with numbers computed separately in Python (pandas and SciPy). All 138 checks pass. [Run it yourself](https://YOUR-USERNAME.github.io/hospital-readmissions-explorer/?selftest).
+The page has a built-in self-test that compares its calculations with numbers computed separately in Python (pandas and SciPy). All 138 checks pass. [Run it yourself](https://proftohire-arch.github.io/hospital-readmissions-explorer/?selftest).
 
 Browser tests covered search, filters, printing, and layouts at 360, 768 and 1280 pixels wide. They ran in Chromium only.
 
-## Built with
+## How it was built
 
-Plain HTML, CSS and JavaScript in one file, with no libraries and no network requests. Charts are hand-written SVG and canvas. Python was used for data preparation and checking.
-
-I built this with Claude, an AI assistant. My part was: YOUR ROLE HERE.
+The site is one HTML file made with plain HTML, CSS and JavaScript. It uses no libraries and makes no network requests, so it loads quickly and works offline. The charts are custom SVG and canvas. Python (pandas and SciPy) prepares the CMS data and recalculates the results separately, so errors in the page's own calculations show up.
 
 ## Run it locally
 
